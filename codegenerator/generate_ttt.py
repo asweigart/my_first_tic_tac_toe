@@ -12,25 +12,25 @@ logging.disable(logging.CRITICAL)
 import copy
 import random
 
-boardTemplate = """print('   |   |   ')
-print(' %s | %s | %s ')
-print('   |   |   ')
-print('---+---+---')
-print('   |   |   ')
-print(' %s | %s | %s ')
-print('   |   |   ')
-print('---+---+---')
-print('   |   |   ')
-print(' %s | %s | %s ')
-print('   |   |   \\n')
-"""
+boardTemplate = """print('''   |   |
+ %s | %s | %s
+   |   |
+---+---+---
+   |   |
+ %s | %s | %s
+   |   |
+---+---+---
+   |   |
+ %s | %s | %s
+   |   |
+''')"""
 
-enterMoveMessage = """print('Enter the number of your move:')
-print('  7|8|9')
-print('  -+-+-')
-print('  4|5|6')
-print('  -+-+-')
-print('  1|2|3')"""
+enterMoveMessage = """print('''Enter the number of your move:
+  7|8|9
+  -+-+-
+  4|5|6
+  -+-+-
+  1|2|3''')"""
 
 # ===== start of copy-pasted tic tac toe code =======================
 def isWinner(bo, le):

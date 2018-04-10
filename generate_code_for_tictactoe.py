@@ -1,6 +1,6 @@
 # Someone told me that I would save a lot of time by writing
 # a program to generate tictactoe.py, so I wrote this program:
-
+;
 fo = open('tictactoe.py', 'w')
 fo.write(r"""import sys
 if sys.version_info[0] == 2:

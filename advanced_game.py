@@ -1,5 +1,6 @@
-#! python 3.12
+#!python
 import random, argparse
+from __future__ import print_function # this make `print` execusible on python 2
 
 # Tic Tac Toe Game with AI
 # This is a simple implementation of Tic Tac Toe where the player can play against an AI.
@@ -126,4 +127,5 @@ def main():
             break
     print("Game over!")
 if __name__ == "__main__":
+
     main()
